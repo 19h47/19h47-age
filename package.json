@@ -17,14 +17,11 @@
 	"scripts": {
 		"dev": "vite",
 		"build": "vite build && vite build --config vite.config.docs.js",
-		"release": "pnpm build && pnpm publish"
+		"release": "pnpm build && pnpm publish --access public"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/19h47/19h47-age.git"
-	},
-	"publishConfig": {
-		"registry": "https://npm.pkg.github.com/"
 	},
 	"keywords": [
 		"tooltip",
