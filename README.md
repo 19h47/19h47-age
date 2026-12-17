@@ -1,5 +1,7 @@
 # @19h47/age
 
+> **Deprecated.** No longer maintained.
+
 ## Event
 
 ```
