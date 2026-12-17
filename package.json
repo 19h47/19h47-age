@@ -37,8 +37,8 @@
 	},
 	"homepage": "https://github.com/19h47/19h47-age#readme",
 	"devDependencies": {
-		"@19h47/prettier-config": "^1.0.0",
-		"prettier": "^2.0.5",
+		"@19h47/prettier-config": "^2.0.0",
+		"prettier": "^3.10.3",
 		"vite": "^8.4.4"
 	},
 	"prettier": "@19h47/prettier-config",
